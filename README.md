@@ -1,4 +1,4 @@
-# 👋 Hello, I'm [Your Name]
+# 👋 Hello, I'm Abdul Muhaimin 
 
 ### 🚀 Full-Stack Developer | Software Engineering Student | IoT Enthusiast
 
@@ -82,9 +82,9 @@ Currently, I am completing my **Bachelor of Information Technology (Hons.) in So
 
 I am always open to discussing new opportunities, innovative projects, or collaborations in full-stack development and IoT. Feel free to reach out!
 
-- 📧 **Email**: [your.email@example.com](mailto:your.email@example.com)
-- 💼 **LinkedIn**: [linkedin.com/in/your-profile](https://linkedin.com/in/your-profile)
-- 🌐 **Portfolio**: [yourportfolio.com](https://yourportfolio.com) *(Optional)*
+- 📧 **Email**: muhaiminnabdul@gmail.com
+- 💼 **LinkedIn**: www.linkedin.com/in/abdul-muhaimin-253b893b4
+
 
 ---
 
