@@ -1,4 +1,4 @@
-# 👋 Hello, I'm Abdul Muhaimin
+# 👋 Hello, I'm MUHAIMIN
 
 ### 🚀 Full-Stack Developer | Software Engineering Student | AI & Cloud Enthusiast
 
